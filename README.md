@@ -1,5 +1,7 @@
 # SystolicDrift
 
+**Case study:** [precisionmechanism.dev/projects/systolic-drift](https://precisionmechanism.dev/projects/systolic-drift)
+
 [![Python 3.10+](figures/badges/python.svg)](https://www.python.org/)
 [![NumPy 1.24+](figures/badges/numpy.svg)](https://numpy.org/)
 [![PyTorch 2.1+](figures/badges/pytorch.svg)](https://pytorch.org/)
